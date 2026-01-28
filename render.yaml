@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: property-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: COMPANY_NAME
+        value: SOMANING KOLI
+      - key: FRONTEND_URL
+        sync: false
+        # Set this to your frontend URL(s), comma-separated if multiple
+        # Example: https://your-frontend.onrender.com,https://your-frontend.vercel.app
